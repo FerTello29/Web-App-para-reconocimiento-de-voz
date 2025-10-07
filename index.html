@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Comandos por voz — “Fernando”</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <h1>Control por voz</h1>
+      <p class="subtitle">Di <strong>“Fernando”</strong> y luego tu orden.</p>
+    </header>
+
+    <section class="panel">
+      <div class="row">
+        <button id="btnToggle" class="btn">🎙️ Iniciar</button>
+        <label class="switch">
+          <input type="checkbox" id="chkTTS" checked />
+          <span>Responder con voz</span>
+        </label>
+      </div>
+
+      <div class="status">
+        <div><span class="pill" id="micState">Mic OFF</span></div>
+        <div class="wake">Palabra clave: <b>Fernando</b></div>
+      </div>
+
+      <div class="cards">
+        <div class="card">
+          <h3>Último texto oído</h3>
+          <p id="lastHeard" class="mono">—</p>
+        </div>
+        <div class="card">
+          <h3>Orden detectada</h3>
+          <p id="detected" class="mono">—</p>
+        </div>
+        <div class="card">
+          <h3>Acción</h3>
+          <p id="action" class="mono">—</p>
+        </div>
+      </div>
+
+      <details class="help">
+        <summary>Órdenes disponibles (11)</summary>
+        <ol>
+          <li>adelante</li>
+          <li>atrás</li>
+          <li>detener</li>
+          <li>vuelta adelante derecha</li>
+          <li>vuelta adelante izquierda</li>
+          <li>vuelta atrás derecha</li>
+          <li>vuelta atrás izquierda</li>
+          <li>giro 90 derecha</li>
+          <li>giro 90 izquierda</li>
+          <li>giro 360 derecha</li>
+          <li>giro 360 izquierda</li>
+        </ol>
+      </details>
+    </section>
+
+    <footer class="footer">
+      <small>Hecho por Fernando Rosales Tello.</small>
+    </footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
